@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+
+# Demo outputs — keep funnel_layout.png and funnel_trace_*.png checked in for the README
+# Remove these lines if you want to track demo runs.
+funnel_trace_*.png
+!funnel_trace_sparc.png
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
